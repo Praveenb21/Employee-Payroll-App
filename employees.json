@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1771565302487,
+    "name": "Radhika Sharma",
+    "department": "Sales",
+    "salary": 20000,
+    "profile": "https://randomuser.me/api/portraits/women/44.jpg"
+  },
+  {
+    "id": 1771565512745,
+    "name": "Praveen Bhagour",
+    "profile": "https://randomuser.me/api/portraits/men/22.jpg",
+    "gender": "Male",
+    "department": "Engineer",
+    "salary": 30000,
+    "startDate": "8 Jun 2018"
+  }
+]
